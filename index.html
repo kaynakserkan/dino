@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Dino: Donanım Peşinde</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrap">
+    <div id="hud">
+      <div id="question">Soru yükleniyor...</div>
+      <div id="blanks"></div>
+    </div>
+    <canvas id="game" width="1000" height="375"></canvas>
+    <div id="overlay" class="hidden">
+      <div id="overlay-title"></div>
+      <div id="overlay-text"></div>
+      <div id="overlay-hint"></div>
+    </div>
+    <div id="intro">
+      <h1>Dino: Donanım Peşinde</h1>
+      <p class="credit">BT Günlükleri tarafından hazırlandı</p>
+      <div class="intro-links">
+        <a href="https://www.youtube.com/@BTG%C3%BCnl%C3%BCkleri" target="_blank" rel="noopener noreferrer">▶ YouTube</a>
+        <a href="https://btgunlukleri.blogspot.com/" target="_blank" rel="noopener noreferrer">✎ Blog</a>
+      </div>
+      <button id="start-btn">Başla</button>
+      <div id="intro-hint">veya BOŞLUK'a bas</div>
+    </div>
+    <div id="end-screen" class="hidden">
+      <h2 id="end-title"></h2>
+      <p id="end-summary"></p>
+      <div class="end-columns">
+        <div class="end-col">
+          <h3>İç Donanım Birimleri</h3>
+          <div id="end-list-ic" class="end-list"></div>
+        </div>
+        <div class="end-col">
+          <h3>Dış Donanım Birimleri</h3>
+          <div id="end-list-dis" class="end-list"></div>
+        </div>
+      </div>
+      <button id="end-restart-btn">Yeniden Oyna</button>
+      <div id="end-card" class="hidden">
+        <div id="end-card-box">
+          <div id="end-card-title"></div>
+          <div id="end-card-text"></div>
+          <button id="end-card-close">Kapat</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
